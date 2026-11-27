@@ -1,5 +1,7 @@
 # 🏥 TA0023 — Hospital Bed & OPD Availability System
 
+A React, Node.js, Express and MongoDB healthcare software project for hospital listings, bed availability, OPD status and doctor appointment management. Availability depends on the accuracy of maintained hospital records.
+
 > A centralized digital platform to monitor hospital bed availability and OPD status in real time — helping patients find the right care, fast.
 
 ---
